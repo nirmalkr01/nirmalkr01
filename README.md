@@ -11,8 +11,9 @@
 ## 🚀 About Me
 
 - 💻 Software Engineer focused on backend & systems
-- ⚙️ Building scalable APIs, AI systems, and OS kernels
-- 🧠 Strong interest in Systems Programming & AI/ML
+- ⚙️ Building scalable full-stack applications with ML integration
+- 🧠 Strong interest in AI/ML, Computer Vision & Systems Programming
+- 🎯 Currently working on attendance management systems with facial recognition
 - 🐧 Linux power user
 - ☕ Tech-stack independent, caffeine dependent
 
@@ -61,6 +62,21 @@
 <p align="center">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nirmalkr01&layout=compact&theme=tokyonight" />
 </p>
+
+---
+
+## 🔥 Featured Project
+
+### 📱 Zapis - Attendance Management System
+A full-stack attendance management system featuring:
+- 🤖 ML-based facial recognition
+- 📍 Proximity validation
+- 👥 Role-based dashboards
+- 🔐 Secure authentication
+
+**Tech Stack:** Next.js • Node.js • Firebase • Python ML Services
+
+[![Repo](https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github)](https://github.com/nirmalkr01/zapis_application)
 
 ---
 
