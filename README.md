@@ -55,7 +55,7 @@ I am a **Computer Science Engineer (AI & ML)** specializing in building robust b
       <br>JavaScript
     </td>
     <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/c-plusplus-icon.svg" alt="icon" width="65" height="65" />
+      <img src="https://skillicons.dev/icons?i=cpp" alt="icon" width="65" height="65" />
       <br>C/C++
     </td>
     <td align="center" width="96">
@@ -134,12 +134,7 @@ I am a **Computer Science Engineer (AI & ML)** specializing in building robust b
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nirmalkr01&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Nirmal's Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nirmalkr01&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Nirmal's Streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nirmalkr01&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nirmalkr01&theme=tokyonight&hide_border=true&bg_color=0D1117" />
 </div>
 
 ---
